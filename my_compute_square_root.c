@@ -15,7 +15,7 @@ int my_computepower_rec(int nb, int p)
     if (p == 0){
         return (result);
     } else {
-        result = nb * my_compute_power_rec(nb, p - 1);
+        result = nb * my_computepower_rec(nb, p - 1);
     }
     return (result);
 }
