@@ -19,7 +19,7 @@ int my_compute_factorial_it(int nb)
     if (nb == 0){
         return (1);
     }
-    while (nb > 1){
+    while (nb > 1) {
         temp = nb;
         if (temp2 == nb){
             nb--;
