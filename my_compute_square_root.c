@@ -5,7 +5,7 @@
 ** day05
 */
 
-int my_computepower_rec(int nb, int p)
+int my_compute_power_rec2(int nb, int p)
 {
     int result = 1;
 
@@ -15,7 +15,7 @@ int my_computepower_rec(int nb, int p)
     if (p == 0){
         return (result);
     } else {
-        result = nb * my_computepower_rec(nb, p - 1);
+        result = nb * my_compute_power_rec2(nb, p - 1);
     }
     return (result);
 }
@@ -28,7 +28,7 @@ int my_compute_square_root(int nb)
         return (0);
     }
     for (int i =1; result < nb; i++){
-        result = my_computepower_rec(i, 2);
+        result = my_compute_power_rec2(i, 2);
         if (result > nb){
             return (0);
             break;
