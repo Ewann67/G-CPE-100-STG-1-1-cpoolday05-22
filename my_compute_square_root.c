@@ -23,11 +23,11 @@ int my_compute_power_rec2(int nb, int p)
 int my_compute_square_root(int nb)
 {
     int result = 0;
-    
+
     if (nb == 1){
         return (1);
     }
-    if (nb >= 0){
+    if (nb <= 0){
         return (0);
     }
     for (int i =1; result < nb; i++){
