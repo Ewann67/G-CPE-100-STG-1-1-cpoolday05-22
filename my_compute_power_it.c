@@ -15,7 +15,7 @@ int my_compute_power_it(int nb, int p)
     if (p < 0){
         return 0;
     }
-    while (p >= 1){
+    while (p >= 1) {
         result = result * nb;
         p--;
     }
